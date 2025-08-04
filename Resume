@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>B.Tech Student Resume</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 20px;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        .container {
+            max-width: 800px;
+            margin: auto;
+            background: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+        h1, h2 {
+            color: #0056b3;
+            border-bottom: 2px solid #0056b3;
+            padding-bottom: 5px;
+            margin-top: 20px;
+        }
+        h1 {
+            text-align: center;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        h2 {
+            font-size: 1.8em;
+        }
+        .contact-info {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .contact-info p {
+            margin: 5px 0;
+        }
+        .section {
+            margin-bottom: 20px;
+        }
+        .section ul {
+            list-style: none;
+            padding: 0;
+        }
+        .section ul li {
+            margin-bottom: 5px;
+        }
+        .project-item {
+            margin-bottom: 10px;
+        }
+        .project-item h3 {
+            margin: 5px 0;
+            color: #333;
+        }
+        .project-item p {
+            margin: 0;
+        }
+        .bold {
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Your Full Name</h1>
+        <div class="contact-info">
+            <p>Email: <a href="mailto:your.email@example.com">your.email@example.com</a> | Phone: +91 12345 67890 | LinkedIn: <a href="https://www.linkedin.com/in/yourprofile" target="_blank">linkedin.com/in/yourprofile</a> | GitHub: <a href="https://github.com/yourusername" target="_blank">github.com/yourusername</a></p>
+            <p>Hyderabad, Telangana, India</p>
+        </div>
+
+        <div class="section">
+            <h2>Objective</h2>
+            <p>Highly motivated and enthusiastic B.Tech undergraduate student seeking an entry-level position to apply learned technical skills and contribute to innovative projects. Eager to learn new technologies, solve challenging problems, and grow within a dynamic organization.</p>
+        </div>
+
+        <div class="section">
+            <h2>Education</h2>
+            <ul>
+                <li>
+                    <p><span class="bold">Bachelor of Technology in [Your Branch - e.g., Computer Science Engineering]</span> | [Your University/College Name], [City]</p>
+                    <p>Expected Graduation: [Month, Year] (e.g., May, 2027)</p>
+                    <p>Current CGPA: [Your CGPA]/10.0 (e.g., 8.5/10.0)</p>
+                </li>
+                <li>
+                    <p><span class="bold">Intermediate (12th Grade)</span> | [Your Junior College Name], [City]</p>
+                    <p>Year of Completion: [Year] | Percentage: [Your Percentage]%</p>
+                </li>
+                <li>
+                    <p><span class="bold">SSC (10th Grade)</span> | [Your High School Name], [City]</p>
+                    <p>Year of Completion: [Year] | Percentage: [Your Percentage]%</p>
+                </li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>Technical Skills</h2>
+            <ul>
+                <li><span class="bold">Programming Languages:</span> Python, Java, C++, C, JavaScript</li>
+                <li><span class="bold">Web Technologies:</span> HTML, CSS, JavaScript, React (Basic)</li>
+                <li><span class="bold">Databases:</span> MySQL, MongoDB (Basic)</li>
+                <li><span class="bold">Operating Systems:</span> Windows, Linux</li>
+                <li><span class="bold">Tools & Technologies:</span> Git, GitHub, VS Code, [Any other relevant tools like Docker (Basic), AWS (Basic)]</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>Projects</h2>
+            <div class="project-item">
+                <h3>Project Title 1: [e.g., E-commerce Website using MERN Stack]</h3>
+                <p><strong>Technologies:</strong> React, Node.js, Express.js, MongoDB</p>
+                <p><strong>Description:</strong> Developed a fully functional e-commerce platform with user authentication, product listings, shopping cart, and payment integration. Implemented RESTful APIs for backend communication.</p>
+                <p><a href="https://github.com/yourusername/project1" target="_blank">GitHub Link</a> | <a href="https://yourproject1demo.com" target="_blank">Live Demo (if any)</a></p>
+            </div>
+            <div class="project-item">
+                <h3>Project Title 2: [e.g., Smart Home Automation System]</h3>
+                <p><strong>Technologies:</strong> Python, Raspberry Pi, Arduino, IoT Sensors</p>
+                <p><strong>Description:</strong> Designed and implemented a smart home system for controlling lights, fans, and temperature using voice commands and a mobile application. Integrated various IoT sensors for data collection.</p>
+                <p><a href="https://github.com/yourusername/project2" target="_blank">GitHub Link</a></p>
+            </div>
+            </div>
+
+        <div class="section">
+            <h2>Achievements & Certifications</h2>
+            <ul>
+                <li>[e.g., Solved 200+ problems on LeetCode/HackerRank (Specify platform)]</li>
+                <li>[e.g., Participated in [Name of Hackathon] and reached the final round.]</li>
+                <li>[e.g., Completed "Python for Data Science" course on Coursera/edX.]</li>
+                <li>[e.g., Awarded "Top Performer" in the departmental coding competition.]</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>Interests</h2>
+            <p>Problem Solving, Competitive Programming, Open Source Contributions, Reading Tech Blogs, [Any other relevant interests]</p>
+        </div>
+
+    </div>
+</body>
+</html>
